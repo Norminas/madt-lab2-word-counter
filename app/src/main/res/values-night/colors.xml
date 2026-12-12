@@ -1,0 +1,10 @@
+<resources>
+    <color name="page">#101A19</color>
+    <color name="paper">#1C2928</color>
+    <color name="ink">#F0F6F4</color>
+    <color name="muted">#B1C6BF</color>
+    <color name="line">#354945</color>
+    <color name="action">#8CE0C9</color>
+    <color name="on_action">#073E36</color>
+    <color name="tint">#223F3A</color>
+</resources>

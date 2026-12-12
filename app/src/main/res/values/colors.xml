@@ -1,0 +1,15 @@
+<resources>
+    <color name="page">#F5F7F6</color>
+    <color name="paper">#FFFFFF</color>
+    <color name="ink">#132E2B</color>
+    <color name="muted">#566B67</color>
+    <color name="line">#D9E3DF</color>
+    <color name="action">#00685B</color>
+    <color name="on_action">#FFFFFF</color>
+    <color name="tint">#DFF2EB</color>
+    <color name="panel">#0C3C36</color>
+    <color name="on_panel">#FFFFFF</color>
+    <color name="subtle">#CAE5DB</color>
+    <color name="highlight">#CEFA90</color>
+    <color name="separator">#426960</color>
+</resources>

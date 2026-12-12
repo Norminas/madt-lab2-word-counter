@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/results"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    android:accessibilityLiveRegion="polite"
+    android:background="@drawable/summary"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingEnd="12dp"
+        android:paddingStart="0dp">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/words"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            app:autoSizeMaxTextSize="48sp"
+            app:autoSizeMinTextSize="14sp"
+            app:autoSizeStepGranularity="2sp"
+            app:autoSizeTextType="uniform"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="@string/no_result"
+            android:textColor="@color/highlight"
+            android:textSize="46sp" />
+
+        <TextView
+            style="@style/MetricLabel"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/words"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        android:background="@color/separator" />
+
+    <TableLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="3"
+        android:paddingStart="16dp"
+        android:paddingEnd="0dp"
+        android:shrinkColumns="0"
+        android:stretchColumns="0">
+
+        <TableRow>
+            <TextView
+                style="@style/MetricLabel"
+                android:text="@string/sentences" />
+
+            <TextView
+                android:id="@+id/sentences"
+                style="@style/MetricValue" />
+        </TableRow>
+
+        <TableRow>
+            <TextView
+                style="@style/MetricLabel"
+                android:text="@string/punctuation" />
+
+            <TextView
+                android:id="@+id/punctuation"
+                style="@style/MetricValue" />
+        </TableRow>
+
+        <TableRow>
+            <TextView
+                style="@style/MetricLabel"
+                android:text="@string/numbers" />
+
+            <TextView
+                android:id="@+id/numbers"
+                style="@style/MetricValue" />
+        </TableRow>
+
+        <TableRow>
+            <TextView
+                style="@style/MetricLabel"
+                android:text="@string/letters" />
+
+            <TextView
+                android:id="@+id/letters"
+                style="@style/MetricValue" />
+        </TableRow>
+    </TableLayout>
+</LinearLayout>

@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Word Counter</string>
+    <string name="input_hint">Type or paste text here…</string>
+    <string name="clear_input">Clear text</string>
+    <string name="discard_title">Discard this draft?</string>
+    <string name="discard_message">To keep this text in history, cancel and tap Count first.</string>
+    <string name="discard">Discard</string>
+    <string name="generate">Generate</string>
+    <string name="count">Count</string>
+    <string name="empty_input">Enter text or generate a sample first.</string>
+    <string name="words">Words</string>
+    <string name="sentences">Sentences</string>
+    <string name="punctuation">Punctuation</string>
+    <string name="numbers">Numbers</string>
+    <string name="letters">Letters</string>
+    <string name="history">History</string>
+    <string name="history_empty">Your counts will appear here during this session.</string>
+    <string name="history_summary">Words %1$d · Sentences %2$d · Punctuation %3$d\nNumbers %4$d · Letters %5$d</string>
+    <string name="restore_entry">Restore text and counts</string>
+    <string name="no_result" translatable="false">–</string>
+    <string-array name="samples">
+        <item>Good morning</item>
+        <item>The war started on September 1. Sad.</item>
+        <item>Our train leaves at %1$d. Ready to go?</item>
+        <item>It’s %1$d°C in Kaunas today!</item>
+        <item>A second-hand book costs €%1$d.50. What a deal!</item>
+        <item>We found %1$d shells, 2 stones and a piece of sea glass.</item>
+    </string-array>
+</resources>

@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Žodžių skaitiklis</string>
+    <string name="input_hint">Įveskite arba įklijuokite tekstą…</string>
+    <string name="clear_input">Išvalyti tekstą</string>
+    <string name="discard_title">Atmesti juodraštį?</string>
+    <string name="discard_message">Jei norite išsaugoti tekstą istorijoje, spauskite „Atšaukti“, tada „Skaičiuoti“.</string>
+    <string name="discard">Atmesti</string>
+    <string name="generate">Generuoti</string>
+    <string name="count">Skaičiuoti</string>
+    <string name="empty_input">Įveskite tekstą arba sugeneruokite pavyzdį.</string>
+    <string name="words">Žodžiai</string>
+    <string name="sentences">Sakiniai</string>
+    <string name="punctuation">Skyrybos ženklai</string>
+    <string name="numbers">Skaičiai</string>
+    <string name="letters">Raidės</string>
+    <string name="history">Istorija</string>
+    <string name="history_empty">Čia matysite šio seanso skaičiavimus.</string>
+    <string name="history_summary">Žodžių %1$d · Sakinių %2$d · Skyrybos ženklų %3$d\nSkaičių %4$d · Raidžių %5$d</string>
+    <string name="restore_entry">Atkurti tekstą ir rezultatus</string>
+    <string-array name="samples">
+        <item>Labas rytas</item>
+        <item>Karas prasidėjo rugsėjo 1 dieną. Liūdna.</item>
+        <item>Traukinys išvyksta %1$d valandą. Jau pasiruošei?</item>
+        <item>Šiandien Kaune %1$d °C!</item>
+        <item>Naudota knyga kainuoja %1$d,50 €. Koks puikus radinys!</item>
+        <item>Paplūdimyje radome %1$d kriauklių ir 2 akmenukus.</item>
+    </string-array>
+</resources>
