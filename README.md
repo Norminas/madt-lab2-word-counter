@@ -2,6 +2,8 @@
 
 Word Counter is an Android app for MADT Lab 2. It counts words, sentences, punctuation marks, numbers and letters. The interface and samples use English by default and switch to Lithuanian when the device language is Lithuanian.
 
+[Lab 3 testing guide](TESTING.md) covers the automated checks, how to run them and how to read the coverage report.
+
 ## Run in Android Studio
 
 1. In Android Studio with support for Android Gradle Plugin 9.5.3, choose **Open** and select the folder containing `settings.gradle.kts`.
